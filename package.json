@@ -2,6 +2,7 @@
   "name": "ShopOnline",
   "version": "0.0.1",
   "private": true,
+  "packageManager": "npm@10.2.0",
   "scripts": {
     "android": "react-native run-android",
     "android:dev": "cross-env ENVFILE=.env.development react-native run-android",
