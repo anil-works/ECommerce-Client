@@ -17,10 +17,14 @@ function App() {
 
   return (
     <SafeAreaProvider>
-      <StatusBar barStyle={isDarkMode ? 'light-content' : 'dark-content'} />
+      <StatusBar barStyle={getStatusBarStyle(isDarkMode)} />
       <AppContent />
     </SafeAreaProvider>
   );
+}
+
+export function getStatusBarStyle(isDarkMode: boolean) {
+  return isDarkMode ? 'light-content' : 'dark-content';
 }
 
 function AppContent() {
